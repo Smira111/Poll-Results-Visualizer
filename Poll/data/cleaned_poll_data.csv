@@ -1,0 +1,481 @@
+Respondent_ID,Timestamp,Age_Group,Gender,Region,Education,Employment,Preferred_Tool,Satisfaction,Fav_Platform,Would_Recommend,Feedback,Date,Month,Week,Feedback_Length,Hour,Day_of_Week
+R0001,2024-04-12 19:28:00,25-34,Male,West,Phd,Student,Python,4,Instagram,Maybe,The interface could be simpler.,2024-04-12,2024-04,15,31,19,Friday
+R0002,2024-09-27 10:07:00,55+,Male,East,High School,Employed,Excel,1,Linkedin,Yes,Very useful and informative!,2024-09-27,2024-09,39,28,10,Friday
+R0003,2024-07-07 20:38:00,18-24,Male,East,Bachelor'S,Employed,Python,2,Instagram,Maybe,Some features are missing.,2024-07-07,2024-07,27,26,20,Sunday
+R0004,2024-05-01 18:22:00,25-34,Female,West,Bachelor'S,Employed,Python,4,Instagram,Yes,Would recommend to others!,2024-05-01,2024-05,18,26,18,Wednesday
+R0005,2024-11-26 10:23:00,18-24,Female,Central,Bachelor'S,Unemployed,R,4,Instagram,Yes,Would recommend to others!,2024-11-26,2024-11,48,26,10,Tuesday
+R0006,2024-04-09 07:23:00,25-34,Non-Binary,West,Bachelor'S,Student,R,5,Youtube,No,Loved the real-world examples.,2024-04-09,2024-04,15,30,7,Tuesday
+R0007,2024-05-10 21:52:00,18-24,Male,North,High School,Self-Employed,Excel,2,Youtube,No,The interface could be simpler.,2024-05-10,2024-05,19,31,21,Friday
+R0008,2024-09-14 23:43:00,45-54,Female,Central,Master'S,Student,Power Bi,4,Twitter/X,Yes,Sometimes crashes on large data.,2024-09-14,2024-09,37,32,23,Saturday
+R0009,2024-10-20 01:59:00,45-54,Female,South,Bachelor'S,Self-Employed,Excel,3,Reddit,Yes,Great experience overall.,2024-10-20,2024-10,42,25,1,Sunday
+R0010,2024-10-03 00:11:00,55+,Male,South,High School,Employed,Sql,2,Instagram,Yes,Clean UI and fast results.,2024-10-03,2024-10,40,26,0,Thursday
+R0011,2024-11-09 21:43:00,18-24,Female,East,Master'S,Self-Employed,Power Bi,4,Linkedin,Yes,Needs more practice datasets.,2024-11-09,2024-11,45,29,21,Saturday
+R0012,2024-12-10 16:26:00,35-44,Male,East,Bachelor'S,Student,Excel,3,Twitter/X,Yes,Needs improvement in documentation.,2024-12-10,2024-12,50,35,16,Tuesday
+R0013,2024-02-28 09:27:00,25-34,Male,East,High School,Employed,Power Bi,3,Linkedin,Yes,Very useful and informative!,2024-02-28,2024-02,9,28,9,Wednesday
+R0014,2024-07-06 15:14:00,25-34,Female,Central,Phd,Employed,Excel,3,Instagram,Yes,Great experience overall.,2024-07-06,2024-07,27,25,15,Saturday
+R0015,2024-07-08 14:50:00,25-34,Male,West,Phd,Employed,Python,3,Linkedin,Yes,Perfect for data science learners.,2024-07-08,2024-07,28,34,14,Monday
+R0016,2024-12-29 22:51:00,25-34,Female,West,Bachelor'S,Employed,Tableau,2,Linkedin,No,Would recommend to others!,2024-12-29,2024-12,52,26,22,Sunday
+R0017,2024-11-15 02:36:00,35-44,Female,North,High School,Employed,Python,2,Youtube,Maybe,Helped me land my internship!,2024-11-15,2024-11,46,29,2,Friday
+R0018,2024-11-02 06:20:00,35-44,Female,Central,Master'S,Employed,Excel,3,Linkedin,Maybe,No feedback provided,2024-11-02,2024-11,44,20,6,Saturday
+R0019,2024-11-24 06:17:00,25-34,Male,Central,Bachelor'S,Student,Excel,2,Instagram,Yes,Very useful and informative!,2024-11-24,2024-11,47,28,6,Sunday
+R0020,2024-03-29 13:49:00,18-24,Female,West,Bachelor'S,Employed,Python,4,Linkedin,No,Sometimes crashes on large data.,2024-03-29,2024-03,13,32,13,Friday
+R0021,2024-09-21 20:01:00,18-24,Female,North,Bachelor'S,Student,Python,3,Twitter/X,Maybe,Perfect for data science learners.,2024-09-21,2024-09,38,34,20,Saturday
+R0022,2024-12-05 14:59:00,18-24,Female,North,Bachelor'S,Unemployed,Power Bi,3,Instagram,Yes,Sometimes crashes on large data.,2024-12-05,2024-12,49,32,14,Thursday
+R0023,2024-09-20 14:34:00,55+,Male,South,Bachelor'S,Employed,Excel,3,Youtube,Yes,Needs more practice datasets.,2024-09-20,2024-09,38,29,14,Friday
+R0024,2024-07-24 16:35:00,18-24,Male,North,Bachelor'S,Unemployed,Python,4,Instagram,Maybe,Would recommend to others!,2024-07-24,2024-07,30,26,16,Wednesday
+R0026,2024-01-02 05:53:00,25-34,Male,Central,Phd,Self-Employed,Excel,5,Twitter/X,Yes,Clean UI and fast results.,2024-01-02,2024-01,1,26,5,Tuesday
+R0027,2024-04-15 03:53:00,45-54,Female,East,Bachelor'S,Self-Employed,R,5,Linkedin,Yes,Some features are missing.,2024-04-15,2024-04,16,26,3,Monday
+R0028,2024-07-09 17:25:00,55+,Female,North,Master'S,Employed,Sql,4,Instagram,Yes,Very useful and informative!,2024-07-09,2024-07,28,28,17,Tuesday
+R0029,2024-02-13 01:09:00,45-54,Female,South,Master'S,Employed,Excel,4,Instagram,Maybe,Too advanced for beginners.,2024-02-13,2024-02,7,27,1,Tuesday
+R0030,2024-09-26 15:14:00,35-44,Female,North,Bachelor'S,Student,R,4,Reddit,Yes,Needs more practice datasets.,2024-09-26,2024-09,39,29,15,Thursday
+R0031,2024-08-02 07:20:00,25-34,Non-Binary,North,Bachelor'S,Self-Employed,Tableau,3,Linkedin,Yes,Very helpful for my career.,2024-08-02,2024-08,31,27,7,Friday
+R0032,2024-07-26 12:17:00,18-24,Female,South,Master'S,Employed,Power Bi,3,Twitter/X,Yes,Some features are missing.,2024-07-26,2024-07,30,26,12,Friday
+R0034,2024-08-04 12:40:00,35-44,Female,West,Master'S,Student,Python,5,Instagram,Yes,Perfect for data science learners.,2024-08-04,2024-08,31,34,12,Sunday
+R0035,2024-06-05 14:44:00,35-44,Male,Central,Bachelor'S,Unemployed,Python,4,Instagram,Yes,Very helpful for my career.,2024-06-05,2024-06,23,27,14,Wednesday
+R0036,2024-03-05 06:08:00,35-44,Male,South,Phd,Self-Employed,Excel,5,Reddit,Maybe,The interface could be simpler.,2024-03-05,2024-03,10,31,6,Tuesday
+R0037,2024-12-09 00:43:00,35-44,Female,East,High School,Unemployed,Excel,3,Linkedin,Yes,Great experience overall.,2024-12-09,2024-12,50,25,0,Monday
+R0038,2024-05-15 23:10:00,35-44,Male,Central,High School,Employed,Excel,4,Linkedin,Yes,Intuitive and beginner friendly.,2024-05-15,2024-05,20,32,23,Wednesday
+R0039,2024-03-21 07:34:00,55+,Male,South,Master'S,Student,Sql,2,Instagram,No,The interface could be simpler.,2024-03-21,2024-03,12,31,7,Thursday
+R0040,2024-10-15 04:41:00,45-54,Male,North,Bachelor'S,Student,Tableau,3,Linkedin,Yes,A bit slow but accurate.,2024-10-15,2024-10,42,24,4,Tuesday
+R0041,2024-08-18 08:27:00,35-44,Female,Central,Bachelor'S,Student,Python,5,Linkedin,Maybe,A bit slow but accurate.,2024-08-18,2024-08,33,24,8,Sunday
+R0042,2024-05-14 08:07:00,35-44,Female,North,Bachelor'S,Student,Python,4,Twitter/X,No,Looking forward to future updates.,2024-05-14,2024-05,20,34,8,Tuesday
+R0043,2024-09-24 01:32:00,18-24,Female,East,Bachelor'S,Employed,R,3,Linkedin,Maybe,Some features are missing.,2024-09-24,2024-09,39,26,1,Tuesday
+R0044,2024-02-17 22:22:00,35-44,Female,East,High School,Student,R,5,Linkedin,Yes,Needs improvement in documentation.,2024-02-17,2024-02,7,35,22,Saturday
+R0045,2024-03-02 23:36:00,18-24,Female,South,Phd,Employed,Excel,3,Youtube,Yes,Outstanding visualizations!,2024-03-02,2024-03,9,27,23,Saturday
+R0046,2024-04-08 11:39:00,35-44,Male,South,Bachelor'S,Unemployed,Power Bi,5,Instagram,Yes,Sometimes crashes on large data.,2024-04-08,2024-04,15,32,11,Monday
+R0047,2024-08-01 02:00:00,55+,Female,West,Master'S,Employed,Python,3,Linkedin,Yes,The interface could be simpler.,2024-08-01,2024-08,31,31,2,Thursday
+R0048,2024-08-14 04:46:00,25-34,Male,North,Master'S,Self-Employed,Excel,3,Linkedin,No,Intuitive and beginner friendly.,2024-08-14,2024-08,33,32,4,Wednesday
+R0049,2024-05-10 00:04:00,25-34,Non-Binary,South,Phd,Employed,Tableau,3,Twitter/X,Maybe,Great experience overall.,2024-05-10,2024-05,19,25,0,Friday
+R0050,2024-08-05 22:13:00,25-34,Female,West,High School,Student,R,2,Linkedin,No,Sometimes crashes on large data.,2024-08-05,2024-08,32,32,22,Monday
+R0051,2024-12-24 08:14:00,18-24,Male,East,Master'S,Employed,Python,2,Instagram,Maybe,Excellent content quality.,2024-12-24,2024-12,52,26,8,Tuesday
+R0052,2024-01-15 09:59:00,35-44,Male,North,Bachelor'S,Student,R,4,Linkedin,No,Looking forward to future updates.,2024-01-15,2024-01,3,34,9,Monday
+R0053,2024-06-27 06:48:00,18-24,Male,Central,Master'S,Student,Python,5,Twitter/X,Yes,No feedback provided,2024-06-27,2024-06,26,20,6,Thursday
+R0054,2024-02-21 03:29:00,18-24,Male,South,Master'S,Employed,Sql,5,Instagram,Yes,Clean UI and fast results.,2024-02-21,2024-02,8,26,3,Wednesday
+R0055,2024-08-18 12:14:00,25-34,Male,Central,Master'S,Student,Python,2,Twitter/X,No,Perfect for data science learners.,2024-08-18,2024-08,33,34,12,Sunday
+R0056,2024-06-19 03:12:00,45-54,Female,West,Bachelor'S,Student,R,4,Youtube,Yes,Great experience overall.,2024-06-19,2024-06,25,25,3,Wednesday
+R0057,2024-06-08 06:58:00,35-44,Female,West,Master'S,Employed,R,2,Twitter/X,Yes,Needs improvement in documentation.,2024-06-08,2024-06,23,35,6,Saturday
+R0058,2024-08-30 21:27:00,18-24,Female,East,Bachelor'S,Unemployed,Sql,1,Instagram,Yes,Would recommend to others!,2024-08-30,2024-08,35,26,21,Friday
+R0059,2024-03-06 09:44:00,25-34,Non-Binary,Central,Master'S,Self-Employed,Python,4,Linkedin,Maybe,Excellent content quality.,2024-03-06,2024-03,10,26,9,Wednesday
+R0060,2024-03-02 20:05:00,25-34,Female,North,Phd,Employed,Python,4,Instagram,Yes,No feedback provided,2024-03-02,2024-03,9,20,20,Saturday
+R0061,2024-10-10 11:43:00,35-44,Female,West,Bachelor'S,Student,Python,2,Linkedin,Maybe,Would recommend to others!,2024-10-10,2024-10,41,26,11,Thursday
+R0062,2024-12-05 10:57:00,35-44,Male,North,Phd,Self-Employed,Python,1,Linkedin,Maybe,The interface could be simpler.,2024-12-05,2024-12,49,31,10,Thursday
+R0063,2024-12-13 06:32:00,25-34,Female,South,High School,Self-Employed,Python,5,Youtube,Yes,Intuitive and beginner friendly.,2024-12-13,2024-12,50,32,6,Friday
+R0064,2024-10-09 19:12:00,25-34,Male,South,High School,Employed,Excel,1,Instagram,Yes,Some features are missing.,2024-10-09,2024-10,41,26,19,Wednesday
+R0065,2024-08-20 02:38:00,25-34,Prefer Not To Say,Central,High School,Unemployed,Python,4,Instagram,Yes,Outstanding visualizations!,2024-08-20,2024-08,34,27,2,Tuesday
+R0066,2024-07-16 07:26:00,45-54,Female,Central,Bachelor'S,Student,Python,4,Twitter/X,No,A bit slow but accurate.,2024-07-16,2024-07,29,24,7,Tuesday
+R0067,2024-05-16 04:32:00,25-34,Female,North,Master'S,Unemployed,Tableau,2,Twitter/X,No,Too advanced for beginners.,2024-05-16,2024-05,20,27,4,Thursday
+R0068,2024-11-02 09:43:00,25-34,Male,North,High School,Unemployed,R,3,Linkedin,Maybe,A bit slow but accurate.,2024-11-02,2024-11,44,24,9,Saturday
+R0069,2024-05-31 14:58:00,25-34,Female,West,High School,Student,R,4,Youtube,Yes,A bit slow but accurate.,2024-05-31,2024-05,22,24,14,Friday
+R0070,2024-06-08 23:40:00,25-34,Female,South,Phd,Employed,Python,5,Linkedin,Yes,Perfect for data science learners.,2024-06-08,2024-06,23,34,23,Saturday
+R0071,2024-06-28 16:48:00,45-54,Male,North,Master'S,Unemployed,Sql,4,Youtube,Yes,Some features are missing.,2024-06-28,2024-06,26,26,16,Friday
+R0072,2024-02-21 11:38:00,25-34,Male,West,Master'S,Student,Python,4,Youtube,No,Great experience overall.,2024-02-21,2024-02,8,25,11,Wednesday
+R0073,2024-04-22 04:48:00,35-44,Female,East,Master'S,Employed,Power Bi,5,Youtube,Yes,Looking forward to future updates.,2024-04-22,2024-04,17,34,4,Monday
+R0074,2024-03-21 16:01:00,35-44,Male,Central,Master'S,Unemployed,Tableau,5,Twitter/X,Yes,Too advanced for beginners.,2024-03-21,2024-03,12,27,16,Thursday
+R0075,2024-05-09 21:22:00,25-34,Female,South,High School,Employed,Python,4,Linkedin,Yes,Sometimes crashes on large data.,2024-05-09,2024-05,19,32,21,Thursday
+R0076,2024-08-11 00:00:00,25-34,Male,South,Bachelor'S,Student,Sql,4,Instagram,Yes,Would recommend to others!,2024-08-11,2024-08,32,26,0,Sunday
+R0077,2024-05-05 01:52:00,45-54,Male,East,Master'S,Employed,Python,4,Twitter/X,Yes,Too advanced for beginners.,2024-05-05,2024-05,18,27,1,Sunday
+R0078,2024-06-20 05:31:00,25-34,Female,West,Bachelor'S,Student,Python,4,Instagram,Yes,Outstanding visualizations!,2024-06-20,2024-06,25,27,5,Thursday
+R0079,2024-09-03 03:54:00,25-34,Male,East,Master'S,Employed,Tableau,4,Youtube,Yes,Intuitive and beginner friendly.,2024-09-03,2024-09,36,32,3,Tuesday
+R0080,2024-07-21 23:58:00,55+,Female,East,High School,Student,Excel,4,Instagram,Yes,Some features are missing.,2024-07-21,2024-07,29,26,23,Sunday
+R0081,2024-09-11 05:23:00,18-24,Male,South,Bachelor'S,Employed,Excel,1,Instagram,No,Sometimes crashes on large data.,2024-09-11,2024-09,37,32,5,Wednesday
+R0082,2024-11-20 19:33:00,18-24,Male,Central,Bachelor'S,Employed,Python,4,Linkedin,Maybe,Would recommend to others!,2024-11-20,2024-11,47,26,19,Wednesday
+R0083,2024-07-16 21:10:00,25-34,Female,East,Master'S,Employed,R,3,Instagram,Yes,Very helpful for my career.,2024-07-16,2024-07,29,27,21,Tuesday
+R0084,2024-08-27 15:32:00,55+,Female,North,Bachelor'S,Employed,Tableau,2,Twitter/X,Maybe,Needs improvement in documentation.,2024-08-27,2024-08,35,35,15,Tuesday
+R0085,2024-07-19 05:15:00,18-24,Female,West,Master'S,Employed,Python,2,Youtube,Yes,Would recommend to others!,2024-07-19,2024-07,29,26,5,Friday
+R0086,2024-12-14 02:19:00,18-24,Female,North,Not Specified,Employed,Python,4,Twitter/X,Yes,Needs improvement in documentation.,2024-12-14,2024-12,50,35,2,Saturday
+R0087,2024-09-08 03:18:00,18-24,Female,North,High School,Student,Python,4,Youtube,Maybe,Very helpful for my career.,2024-09-08,2024-09,36,27,3,Sunday
+R0088,2024-12-11 02:18:00,18-24,Male,Central,Master'S,Employed,Python,3,Reddit,No,Intuitive and beginner friendly.,2024-12-11,2024-12,50,32,2,Wednesday
+R0089,2024-05-27 06:51:00,18-24,Male,East,Not Specified,Student,Power Bi,4,Youtube,Maybe,Some features are missing.,2024-05-27,2024-05,22,26,6,Monday
+R0090,2024-05-07 06:17:00,25-34,Female,West,High School,Unemployed,R,4,Linkedin,Yes,Great experience overall.,2024-05-07,2024-05,19,25,6,Tuesday
+R0091,2024-12-25 00:10:00,35-44,Female,South,Master'S,Student,Sql,3,Youtube,Yes,Perfect for data science learners.,2024-12-25,2024-12,52,34,0,Wednesday
+R0092,2024-05-30 09:34:00,18-24,Female,West,Bachelor'S,Employed,R,4,Linkedin,Maybe,Clean UI and fast results.,2024-05-30,2024-05,22,26,9,Thursday
+R0093,2024-09-19 15:25:00,25-34,Male,North,Bachelor'S,Employed,Excel,5,Linkedin,Yes,Very helpful for my career.,2024-09-19,2024-09,38,27,15,Thursday
+R0094,2024-04-21 19:59:00,18-24,Male,South,High School,Employed,Python,5,Twitter/X,Yes,Perfect for data science learners.,2024-04-21,2024-04,16,34,19,Sunday
+R0095,2024-01-02 00:47:00,25-34,Female,Central,Master'S,Student,R,4,Instagram,No,Good but could add more tutorials.,2024-01-02,2024-01,1,34,0,Tuesday
+R0096,2024-09-10 11:04:00,25-34,Female,West,Master'S,Employed,Python,4,Linkedin,Maybe,Intuitive and beginner friendly.,2024-09-10,2024-09,37,32,11,Tuesday
+R0097,2024-02-06 22:08:00,35-44,Female,East,Bachelor'S,Employed,Python,2,Linkedin,Maybe,Outstanding visualizations!,2024-02-06,2024-02,6,27,22,Tuesday
+R0098,2024-08-20 02:18:00,18-24,Female,South,Master'S,Employed,Excel,3,Linkedin,Yes,Loved the real-world examples.,2024-08-20,2024-08,34,30,2,Tuesday
+R0099,2024-10-30 15:02:00,25-34,Female,Central,Bachelor'S,Employed,Sql,2,Reddit,Maybe,Some features are missing.,2024-10-30,2024-10,44,26,15,Wednesday
+R0100,2024-05-31 21:55:00,18-24,Male,East,Bachelor'S,Employed,Excel,5,Linkedin,Yes,Loved the real-world examples.,2024-05-31,2024-05,22,30,21,Friday
+R0101,2024-06-09 23:51:00,45-54,Male,West,Bachelor'S,Employed,Python,2,Linkedin,Yes,Would recommend to others!,2024-06-09,2024-06,23,26,23,Sunday
+R0103,2024-04-13 19:34:00,35-44,Male,North,High School,Employed,Python,5,Instagram,Yes,Sometimes crashes on large data.,2024-04-13,2024-04,15,32,19,Saturday
+R0104,2024-04-21 02:24:00,18-24,Female,North,Bachelor'S,Employed,Excel,5,Reddit,Yes,Some features are missing.,2024-04-21,2024-04,16,26,2,Sunday
+R0105,2024-12-14 17:45:00,45-54,Male,West,Master'S,Student,Tableau,5,Linkedin,No,Clean UI and fast results.,2024-12-14,2024-12,50,26,17,Saturday
+R0106,2024-12-03 01:53:00,18-24,Female,North,Bachelor'S,Student,Sql,1,Twitter/X,Yes,Needs more practice datasets.,2024-12-03,2024-12,49,29,1,Tuesday
+R0107,2024-06-11 15:40:00,18-24,Male,South,Bachelor'S,Student,Python,1,Twitter/X,Yes,Clean UI and fast results.,2024-06-11,2024-06,24,26,15,Tuesday
+R0108,2024-06-09 03:32:00,25-34,Male,Central,High School,Student,R,4,Reddit,Yes,Intuitive and beginner friendly.,2024-06-09,2024-06,23,32,3,Sunday
+R0109,2024-10-03 15:19:00,18-24,Male,East,Bachelor'S,Employed,R,2,Twitter/X,Yes,A bit slow but accurate.,2024-10-03,2024-10,40,24,15,Thursday
+R0110,2024-05-14 02:16:00,55+,Male,West,Bachelor'S,Employed,Excel,1,Youtube,Yes,Would recommend to others!,2024-05-14,2024-05,20,26,2,Tuesday
+R0111,2024-05-07 00:47:00,45-54,Female,East,Master'S,Student,Excel,4,Linkedin,Maybe,Loved the real-world examples.,2024-05-07,2024-05,19,30,0,Tuesday
+R0112,2024-01-22 13:29:00,18-24,Male,East,Bachelor'S,Unemployed,Excel,5,Instagram,Maybe,Helped me land my internship!,2024-01-22,2024-01,4,29,13,Monday
+R0113,2024-02-07 05:44:00,35-44,Female,North,Master'S,Student,Excel,3,Instagram,Yes,Good but could add more tutorials.,2024-02-07,2024-02,6,34,5,Wednesday
+R0114,2024-02-20 21:07:00,55+,Male,South,Master'S,Self-Employed,Python,4,Reddit,Maybe,Great experience overall.,2024-02-20,2024-02,8,25,21,Tuesday
+R0115,2024-10-09 01:20:00,45-54,Male,South,Bachelor'S,Employed,Tableau,4,Linkedin,Yes,Needs improvement in documentation.,2024-10-09,2024-10,41,35,1,Wednesday
+R0116,2024-10-12 00:27:00,35-44,Male,South,Master'S,Employed,Python,3,Linkedin,Yes,The interface could be simpler.,2024-10-12,2024-10,41,31,0,Saturday
+R0117,2024-11-12 15:18:00,45-54,Female,West,Bachelor'S,Student,Excel,4,Instagram,Maybe,Loved the real-world examples.,2024-11-12,2024-11,46,30,15,Tuesday
+R0118,2024-01-04 02:48:00,55+,Female,South,Master'S,Employed,R,3,Linkedin,Yes,Too advanced for beginners.,2024-01-04,2024-01,1,27,2,Thursday
+R0119,2024-01-17 11:27:00,35-44,Male,East,Bachelor'S,Employed,R,2,Linkedin,Maybe,Needs more practice datasets.,2024-01-17,2024-01,3,29,11,Wednesday
+R0120,2024-06-06 13:52:00,18-24,Male,South,Bachelor'S,Unemployed,Power Bi,5,Reddit,Yes,Looking forward to future updates.,2024-06-06,2024-06,23,34,13,Thursday
+R0121,2024-01-06 02:59:00,25-34,Female,North,Bachelor'S,Employed,Power Bi,2,Instagram,Maybe,Great experience overall.,2024-01-06,2024-01,1,25,2,Saturday
+R0122,2024-08-20 04:23:00,45-54,Male,East,Bachelor'S,Unemployed,Tableau,5,Twitter/X,Yes,Intuitive and beginner friendly.,2024-08-20,2024-08,34,32,4,Tuesday
+R0123,2024-12-14 16:45:00,18-24,Male,North,Bachelor'S,Student,R,3,Youtube,Yes,Intuitive and beginner friendly.,2024-12-14,2024-12,50,32,16,Saturday
+R0124,2024-06-29 02:59:00,45-54,Female,North,Bachelor'S,Employed,Tableau,4,Instagram,Yes,Looking forward to future updates.,2024-06-29,2024-06,26,34,2,Saturday
+R0125,2024-04-25 20:31:00,18-24,Female,North,High School,Employed,R,4,Linkedin,No,Outstanding visualizations!,2024-04-25,2024-04,17,27,20,Thursday
+R0126,2024-06-09 02:17:00,18-24,Male,South,Phd,Employed,Power Bi,2,Linkedin,Yes,Helped me land my internship!,2024-06-09,2024-06,23,29,2,Sunday
+R0127,2024-10-07 09:30:00,25-34,Female,West,Master'S,Student,R,1,Instagram,Maybe,Some features are missing.,2024-10-07,2024-10,41,26,9,Monday
+R0128,2024-02-23 02:39:00,18-24,Female,South,Not Specified,Employed,Sql,4,Twitter/X,Yes,Sometimes crashes on large data.,2024-02-23,2024-02,8,32,2,Friday
+R0129,2024-06-22 23:49:00,55+,Male,South,Bachelor'S,Employed,Sql,5,Instagram,Yes,Very useful and informative!,2024-06-22,2024-06,25,28,23,Saturday
+R0130,2024-10-14 14:21:00,45-54,Female,West,Master'S,Employed,Tableau,5,Linkedin,Yes,The interface could be simpler.,2024-10-14,2024-10,42,31,14,Monday
+R0131,2024-05-30 01:26:00,45-54,Female,North,Master'S,Student,Python,4,Twitter/X,Yes,Sometimes crashes on large data.,2024-05-30,2024-05,22,32,1,Thursday
+R0132,2024-09-29 07:32:00,35-44,Male,Central,Master'S,Self-Employed,Python,5,Reddit,Maybe,Some features are missing.,2024-09-29,2024-09,39,26,7,Sunday
+R0133,2024-10-25 21:47:00,18-24,Male,East,Bachelor'S,Student,Power Bi,4,Youtube,Yes,Very helpful for my career.,2024-10-25,2024-10,43,27,21,Friday
+R0134,2024-02-08 09:54:00,25-34,Male,East,Bachelor'S,Self-Employed,Python,5,Youtube,No,The interface could be simpler.,2024-02-08,2024-02,6,31,9,Thursday
+R0135,2024-01-26 02:49:00,35-44,Female,East,High School,Self-Employed,Power Bi,4,Youtube,Yes,Excellent content quality.,2024-01-26,2024-01,4,26,2,Friday
+R0137,2024-02-05 12:19:00,18-24,Female,East,Master'S,Employed,R,5,Youtube,Maybe,Too advanced for beginners.,2024-02-05,2024-02,6,27,12,Monday
+R0138,2024-11-16 07:45:00,25-34,Female,South,Master'S,Employed,Power Bi,4,Linkedin,Yes,Outstanding visualizations!,2024-11-16,2024-11,46,27,7,Saturday
+R0139,2024-05-21 11:50:00,25-34,Male,Central,Bachelor'S,Unemployed,Excel,5,Twitter/X,Yes,Very useful and informative!,2024-05-21,2024-05,21,28,11,Tuesday
+R0140,2024-05-22 01:01:00,55+,Female,North,Master'S,Student,Excel,4,Twitter/X,Maybe,Some features are missing.,2024-05-22,2024-05,21,26,1,Wednesday
+R0141,2024-10-14 22:21:00,45-54,Male,East,Bachelor'S,Employed,Excel,3,Linkedin,Maybe,Helped me land my internship!,2024-10-14,2024-10,42,29,22,Monday
+R0142,2024-02-20 21:57:00,25-34,Female,East,Bachelor'S,Employed,R,1,Youtube,Yes,Too advanced for beginners.,2024-02-20,2024-02,8,27,21,Tuesday
+R0143,2024-02-27 21:48:00,35-44,Female,North,Bachelor'S,Employed,Tableau,4,Reddit,Yes,Helped me land my internship!,2024-02-27,2024-02,9,29,21,Tuesday
+R0144,2024-06-28 09:05:00,35-44,Male,South,Phd,Student,Python,4,Linkedin,Yes,The interface could be simpler.,2024-06-28,2024-06,26,31,9,Friday
+R0145,2024-09-27 21:42:00,18-24,Male,West,High School,Employed,Sql,5,Youtube,Yes,Excellent content quality.,2024-09-27,2024-09,39,26,21,Friday
+R0146,2024-04-10 00:07:00,45-54,Male,Central,Phd,Self-Employed,Power Bi,2,Linkedin,Maybe,Helped me land my internship!,2024-04-10,2024-04,15,29,0,Wednesday
+R0147,2024-02-22 11:43:00,45-54,Male,South,Master'S,Student,Python,5,Twitter/X,No,Looking forward to future updates.,2024-02-22,2024-02,8,34,11,Thursday
+R0148,2024-01-05 06:03:00,25-34,Male,West,High School,Unemployed,Excel,5,Instagram,Yes,Perfect for data science learners.,2024-01-05,2024-01,1,34,6,Friday
+R0149,2024-09-18 12:31:00,25-34,Male,Central,Bachelor'S,Student,Excel,3,Twitter/X,Yes,Loved the real-world examples.,2024-09-18,2024-09,38,30,12,Wednesday
+R0150,2024-12-15 14:34:00,18-24,Prefer Not To Say,Central,Master'S,Employed,Python,5,Reddit,Yes,A bit slow but accurate.,2024-12-15,2024-12,50,24,14,Sunday
+R0151,2024-11-06 07:51:00,25-34,Male,North,Bachelor'S,Student,Sql,5,Youtube,Yes,Too advanced for beginners.,2024-11-06,2024-11,45,27,7,Wednesday
+R0152,2024-05-23 12:49:00,18-24,Male,West,Phd,Student,Python,5,Youtube,Yes,Sometimes crashes on large data.,2024-05-23,2024-05,21,32,12,Thursday
+R0153,2024-05-03 09:29:00,45-54,Female,South,Phd,Unemployed,Python,5,Linkedin,Yes,Helped me land my internship!,2024-05-03,2024-05,18,29,9,Friday
+R0155,2024-11-14 18:27:00,25-34,Non-Binary,East,Bachelor'S,Employed,R,4,Linkedin,Yes,Looking forward to future updates.,2024-11-14,2024-11,46,34,18,Thursday
+R0156,2024-02-27 22:25:00,55+,Female,North,Phd,Student,Excel,3,Youtube,Yes,Very helpful for my career.,2024-02-27,2024-02,9,27,22,Tuesday
+R0157,2024-08-16 20:22:00,35-44,Female,West,Master'S,Employed,Tableau,5,Instagram,Yes,Good but could add more tutorials.,2024-08-16,2024-08,33,34,20,Friday
+R0158,2024-05-06 08:11:00,18-24,Male,South,High School,Employed,Excel,4,Linkedin,Yes,Very useful and informative!,2024-05-06,2024-05,19,28,8,Monday
+R0159,2024-05-08 00:46:00,18-24,Male,Central,High School,Employed,Excel,4,Twitter/X,Yes,The interface could be simpler.,2024-05-08,2024-05,19,31,0,Wednesday
+R0160,2024-10-16 21:47:00,18-24,Male,Central,Bachelor'S,Student,Python,3,Linkedin,Yes,A bit slow but accurate.,2024-10-16,2024-10,42,24,21,Wednesday
+R0161,2024-03-29 07:44:00,35-44,Female,West,Phd,Self-Employed,R,5,Linkedin,Yes,Excellent content quality.,2024-03-29,2024-03,13,26,7,Friday
+R0162,2024-09-28 06:04:00,18-24,Male,North,Master'S,Employed,Python,2,Instagram,Yes,Would recommend to others!,2024-09-28,2024-09,39,26,6,Saturday
+R0163,2024-10-04 22:02:00,25-34,Male,West,Master'S,Employed,Python,5,Linkedin,Maybe,Needs improvement in documentation.,2024-10-04,2024-10,40,35,22,Friday
+R0164,2024-03-16 15:50:00,55+,Prefer Not To Say,North,High School,Student,Excel,3,Linkedin,Maybe,Would recommend to others!,2024-03-16,2024-03,11,26,15,Saturday
+R0165,2024-03-26 13:27:00,18-24,Male,North,Bachelor'S,Self-Employed,Python,2,Linkedin,No,Clean UI and fast results.,2024-03-26,2024-03,13,26,13,Tuesday
+R0166,2024-03-09 14:48:00,45-54,Male,Central,Master'S,Employed,Python,4,Instagram,Yes,Great experience overall.,2024-03-09,2024-03,10,25,14,Saturday
+R0167,2024-04-03 13:51:00,55+,Male,North,Bachelor'S,Employed,Python,1,Linkedin,Maybe,Great experience overall.,2024-04-03,2024-04,14,25,13,Wednesday
+R0168,2024-07-22 15:25:00,18-24,Prefer Not To Say,South,Bachelor'S,Student,Sql,4,Twitter/X,No,Good but could add more tutorials.,2024-07-22,2024-07,30,34,15,Monday
+R0169,2024-12-06 06:35:00,45-54,Male,Central,High School,Unemployed,Sql,5,Linkedin,Yes,Great experience overall.,2024-12-06,2024-12,49,25,6,Friday
+R0170,2024-10-15 04:22:00,25-34,Female,South,Master'S,Student,Excel,5,Reddit,Yes,Sometimes crashes on large data.,2024-10-15,2024-10,42,32,4,Tuesday
+R0171,2024-09-06 09:53:00,45-54,Female,South,Phd,Self-Employed,Power Bi,2,Youtube,Maybe,Loved the real-world examples.,2024-09-06,2024-09,36,30,9,Friday
+R0172,2024-11-20 03:33:00,25-34,Male,Central,Bachelor'S,Employed,Tableau,2,Instagram,Yes,Loved the real-world examples.,2024-11-20,2024-11,47,30,3,Wednesday
+R0173,2024-06-28 09:57:00,35-44,Female,North,Bachelor'S,Student,Excel,5,Youtube,Yes,Good but could add more tutorials.,2024-06-28,2024-06,26,34,9,Friday
+R0174,2024-05-26 00:55:00,25-34,Male,West,Master'S,Self-Employed,Python,5,Youtube,No,Sometimes crashes on large data.,2024-05-26,2024-05,21,32,0,Sunday
+R0175,2024-11-20 12:03:00,45-54,Male,Central,Phd,Student,Tableau,4,Reddit,Maybe,Too advanced for beginners.,2024-11-20,2024-11,47,27,12,Wednesday
+R0176,2024-01-16 23:15:00,35-44,Female,Central,High School,Self-Employed,Excel,4,Twitter/X,Yes,Some features are missing.,2024-01-16,2024-01,3,26,23,Tuesday
+R0177,2024-09-03 01:48:00,25-34,Female,West,Bachelor'S,Unemployed,Excel,3,Linkedin,Yes,Helped me land my internship!,2024-09-03,2024-09,36,29,1,Tuesday
+R0178,2024-06-08 19:23:00,45-54,Female,South,Bachelor'S,Self-Employed,Tableau,5,Twitter/X,Yes,No feedback provided,2024-06-08,2024-06,23,20,19,Saturday
+R0179,2024-06-26 02:59:00,18-24,Female,South,Master'S,Student,R,4,Twitter/X,No,Needs more practice datasets.,2024-06-26,2024-06,26,29,2,Wednesday
+R0180,2024-02-02 00:50:00,18-24,Male,West,Bachelor'S,Self-Employed,Excel,3,Twitter/X,Yes,Perfect for data science learners.,2024-02-02,2024-02,5,34,0,Friday
+R0181,2024-04-10 11:02:00,18-24,Male,Central,High School,Employed,Sql,3,Instagram,Yes,Sometimes crashes on large data.,2024-04-10,2024-04,15,32,11,Wednesday
+R0182,2024-03-05 00:39:00,25-34,Male,East,Master'S,Self-Employed,R,5,Youtube,Maybe,Perfect for data science learners.,2024-03-05,2024-03,10,34,0,Tuesday
+R0183,2024-11-25 10:43:00,18-24,Male,South,Master'S,Employed,Excel,1,Reddit,Yes,Excellent content quality.,2024-11-25,2024-11,48,26,10,Monday
+R0184,2024-10-11 12:11:00,55+,Male,North,High School,Self-Employed,R,3,Linkedin,No,Intuitive and beginner friendly.,2024-10-11,2024-10,41,32,12,Friday
+R0185,2024-04-04 13:01:00,18-24,Male,North,Master'S,Employed,Excel,4,Linkedin,Yes,A bit slow but accurate.,2024-04-04,2024-04,14,24,13,Thursday
+R0186,2024-09-09 18:49:00,35-44,Male,West,Bachelor'S,Employed,Tableau,2,Linkedin,Yes,Outstanding visualizations!,2024-09-09,2024-09,37,27,18,Monday
+R0187,2024-02-04 22:16:00,18-24,Male,East,Bachelor'S,Student,Python,2,Youtube,Yes,Helped me land my internship!,2024-02-04,2024-02,5,29,22,Sunday
+R0188,2024-03-30 07:28:00,45-54,Female,Central,Bachelor'S,Self-Employed,Excel,5,Twitter/X,Yes,Outstanding visualizations!,2024-03-30,2024-03,13,27,7,Saturday
+R0189,2024-03-30 01:50:00,55+,Female,West,Master'S,Employed,Python,5,Twitter/X,Yes,The interface could be simpler.,2024-03-30,2024-03,13,31,1,Saturday
+R0190,2024-04-14 06:03:00,25-34,Male,North,Bachelor'S,Employed,Excel,5,Instagram,Yes,Would recommend to others!,2024-04-14,2024-04,15,26,6,Sunday
+R0191,2024-11-09 20:49:00,45-54,Non-Binary,East,Master'S,Self-Employed,R,5,Twitter/X,No,Would recommend to others!,2024-11-09,2024-11,45,26,20,Saturday
+R0192,2024-03-15 23:35:00,18-24,Female,East,Master'S,Employed,Tableau,4,Instagram,Maybe,Great experience overall.,2024-03-15,2024-03,11,25,23,Friday
+R0193,2024-08-04 20:56:00,45-54,Male,East,Master'S,Student,Python,5,Instagram,Maybe,No feedback provided,2024-08-04,2024-08,31,20,20,Sunday
+R0194,2024-06-12 09:36:00,18-24,Female,West,Master'S,Employed,Excel,4,Youtube,Yes,Very useful and informative!,2024-06-12,2024-06,24,28,9,Wednesday
+R0195,2024-07-10 02:48:00,45-54,Female,West,Master'S,Employed,Python,4,Reddit,Yes,Clean UI and fast results.,2024-07-10,2024-07,28,26,2,Wednesday
+R0196,2024-04-08 15:35:00,18-24,Female,Central,High School,Employed,Power Bi,5,Reddit,Yes,Sometimes crashes on large data.,2024-04-08,2024-04,15,32,15,Monday
+R0197,2024-04-05 23:22:00,25-34,Male,South,Bachelor'S,Student,Power Bi,3,Reddit,Maybe,Would recommend to others!,2024-04-05,2024-04,14,26,23,Friday
+R0198,2024-07-08 04:11:00,35-44,Female,North,Phd,Student,Sql,4,Instagram,Yes,Clean UI and fast results.,2024-07-08,2024-07,28,26,4,Monday
+R0199,2024-07-01 12:22:00,18-24,Male,West,High School,Student,Tableau,4,Instagram,Maybe,Would recommend to others!,2024-07-01,2024-07,27,26,12,Monday
+R0200,2024-08-04 02:40:00,18-24,Female,North,Master'S,Employed,Tableau,2,Youtube,Yes,Very useful and informative!,2024-08-04,2024-08,31,28,2,Sunday
+R0201,2024-10-12 16:48:00,18-24,Female,South,Phd,Student,Python,2,Reddit,Maybe,Great experience overall.,2024-10-12,2024-10,41,25,16,Saturday
+R0202,2024-03-02 19:47:00,25-34,Female,North,High School,Employed,Python,5,Linkedin,Maybe,Needs improvement in documentation.,2024-03-02,2024-03,9,35,19,Saturday
+R0203,2024-08-04 21:12:00,25-34,Female,West,Master'S,Unemployed,R,5,Instagram,Maybe,Would recommend to others!,2024-08-04,2024-08,31,26,21,Sunday
+R0205,2024-04-09 11:40:00,25-34,Male,West,Bachelor'S,Employed,Power Bi,2,Twitter/X,Yes,Needs improvement in documentation.,2024-04-09,2024-04,15,35,11,Tuesday
+R0206,2024-03-16 08:06:00,18-24,Male,Central,High School,Self-Employed,Python,2,Instagram,Yes,Very helpful for my career.,2024-03-16,2024-03,11,27,8,Saturday
+R0207,2024-10-10 13:30:00,45-54,Female,North,High School,Unemployed,Power Bi,5,Instagram,Yes,No feedback provided,2024-10-10,2024-10,41,20,13,Thursday
+R0208,2024-02-21 18:57:00,18-24,Male,North,Master'S,Employed,Excel,4,Linkedin,Yes,Helped me land my internship!,2024-02-21,2024-02,8,29,18,Wednesday
+R0209,2024-05-23 20:04:00,18-24,Male,South,Master'S,Employed,Excel,3,Instagram,Yes,Would recommend to others!,2024-05-23,2024-05,21,26,20,Thursday
+R0210,2024-04-08 11:24:00,18-24,Male,Central,Master'S,Self-Employed,Python,4,Youtube,Yes,Some features are missing.,2024-04-08,2024-04,15,26,11,Monday
+R0211,2024-02-22 22:15:00,25-34,Male,North,Bachelor'S,Employed,Python,3,Linkedin,Yes,Good but could add more tutorials.,2024-02-22,2024-02,8,34,22,Thursday
+R0212,2024-02-26 06:44:00,45-54,Non-Binary,South,High School,Self-Employed,Excel,4,Twitter/X,Yes,Perfect for data science learners.,2024-02-26,2024-02,9,34,6,Monday
+R0213,2024-06-29 09:57:00,25-34,Female,North,Master'S,Student,Excel,5,Twitter/X,Yes,Sometimes crashes on large data.,2024-06-29,2024-06,26,32,9,Saturday
+R0214,2024-08-10 04:34:00,18-24,Non-Binary,West,Not Specified,Unemployed,Python,4,Youtube,Maybe,Loved the real-world examples.,2024-08-10,2024-08,32,30,4,Saturday
+R0216,2024-05-25 14:11:00,45-54,Male,West,Master'S,Employed,Power Bi,4,Reddit,Yes,Clean UI and fast results.,2024-05-25,2024-05,21,26,14,Saturday
+R0217,2024-01-09 09:57:00,18-24,Male,Central,Master'S,Student,Power Bi,5,Twitter/X,Yes,No feedback provided,2024-01-09,2024-01,2,20,9,Tuesday
+R0218,2024-09-09 05:06:00,35-44,Female,South,Phd,Employed,Power Bi,4,Reddit,Maybe,Would recommend to others!,2024-09-09,2024-09,37,26,5,Monday
+R0219,2024-06-22 12:39:00,55+,Male,West,High School,Student,R,2,Reddit,Yes,Good but could add more tutorials.,2024-06-22,2024-06,25,34,12,Saturday
+R0220,2024-06-18 08:49:00,18-24,Female,North,Master'S,Self-Employed,Python,4,Linkedin,Yes,Needs more practice datasets.,2024-06-18,2024-06,25,29,8,Tuesday
+R0221,2024-10-09 01:04:00,35-44,Female,Central,Bachelor'S,Self-Employed,Tableau,3,Linkedin,Yes,Perfect for data science learners.,2024-10-09,2024-10,41,34,1,Wednesday
+R0222,2024-01-29 04:37:00,35-44,Male,West,Phd,Student,R,5,Linkedin,Yes,The interface could be simpler.,2024-01-29,2024-01,5,31,4,Monday
+R0223,2024-12-04 07:47:00,25-34,Non-Binary,Central,Bachelor'S,Self-Employed,Python,4,Twitter/X,Yes,The interface could be simpler.,2024-12-04,2024-12,49,31,7,Wednesday
+R0224,2024-12-30 00:21:00,18-24,Female,North,Master'S,Self-Employed,Python,5,Linkedin,Maybe,Needs more practice datasets.,2024-12-30,2024-12,1,29,0,Monday
+R0225,2024-05-24 06:24:00,18-24,Female,North,Master'S,Employed,R,2,Linkedin,Maybe,No feedback provided,2024-05-24,2024-05,21,20,6,Friday
+R0226,2024-10-27 03:35:00,45-54,Male,South,High School,Employed,Python,5,Instagram,Yes,Needs more practice datasets.,2024-10-27,2024-10,43,29,3,Sunday
+R0227,2024-03-10 18:43:00,55+,Male,South,Bachelor'S,Student,Python,4,Linkedin,Yes,Needs more practice datasets.,2024-03-10,2024-03,10,29,18,Sunday
+R0228,2024-06-30 06:26:00,35-44,Female,South,Master'S,Student,Python,5,Linkedin,Yes,Outstanding visualizations!,2024-06-30,2024-06,26,27,6,Sunday
+R0229,2024-07-20 18:38:00,25-34,Male,South,Bachelor'S,Student,Python,3,Instagram,Yes,Needs improvement in documentation.,2024-07-20,2024-07,29,35,18,Saturday
+R0231,2024-05-20 17:27:00,35-44,Female,South,Bachelor'S,Student,Excel,5,Instagram,Yes,Needs improvement in documentation.,2024-05-20,2024-05,21,35,17,Monday
+R0232,2024-05-05 19:27:00,25-34,Male,West,Not Specified,Self-Employed,Excel,3,Instagram,Maybe,No feedback provided,2024-05-05,2024-05,18,20,19,Sunday
+R0233,2024-11-12 08:38:00,18-24,Female,East,Not Specified,Student,Python,3,Instagram,Maybe,Very helpful for my career.,2024-11-12,2024-11,46,27,8,Tuesday
+R0234,2024-01-01 02:12:00,45-54,Non-Binary,North,Bachelor'S,Employed,Python,4,Youtube,Yes,The interface could be simpler.,2024-01-01,2024-01,1,31,2,Monday
+R0235,2024-12-13 16:24:00,25-34,Female,East,High School,Self-Employed,Excel,4,Twitter/X,Yes,Would recommend to others!,2024-12-13,2024-12,50,26,16,Friday
+R0236,2024-11-07 00:37:00,45-54,Male,North,Bachelor'S,Self-Employed,Excel,3,Instagram,Yes,Perfect for data science learners.,2024-11-07,2024-11,45,34,0,Thursday
+R0237,2024-04-26 05:57:00,18-24,Female,Central,Bachelor'S,Student,R,3,Instagram,Yes,Perfect for data science learners.,2024-04-26,2024-04,17,34,5,Friday
+R0238,2024-02-13 12:31:00,18-24,Male,North,Bachelor'S,Employed,R,3,Youtube,Yes,Sometimes crashes on large data.,2024-02-13,2024-02,7,32,12,Tuesday
+R0239,2024-06-21 14:20:00,18-24,Male,West,Bachelor'S,Employed,Power Bi,5,Reddit,Yes,Outstanding visualizations!,2024-06-21,2024-06,25,27,14,Friday
+R0240,2024-03-20 21:20:00,25-34,Female,Central,Bachelor'S,Student,Python,4,Youtube,Maybe,Loved the real-world examples.,2024-03-20,2024-03,12,30,21,Wednesday
+R0241,2024-07-21 04:35:00,55+,Male,Central,Bachelor'S,Student,R,5,Twitter/X,No,Needs more practice datasets.,2024-07-21,2024-07,29,29,4,Sunday
+R0242,2024-08-14 18:19:00,18-24,Male,West,Master'S,Employed,Excel,5,Linkedin,Yes,Too advanced for beginners.,2024-08-14,2024-08,33,27,18,Wednesday
+R0243,2024-02-16 08:48:00,45-54,Female,Central,Bachelor'S,Employed,Excel,4,Linkedin,No,Some features are missing.,2024-02-16,2024-02,7,26,8,Friday
+R0244,2024-01-14 14:30:00,25-34,Male,Central,Master'S,Employed,Python,2,Linkedin,Yes,Outstanding visualizations!,2024-01-14,2024-01,2,27,14,Sunday
+R0245,2024-01-01 20:53:00,45-54,Male,West,Bachelor'S,Employed,R,1,Reddit,Yes,Would recommend to others!,2024-01-01,2024-01,1,26,20,Monday
+R0246,2024-09-15 15:22:00,18-24,Female,East,Not Specified,Employed,Tableau,3,Twitter/X,Yes,Great experience overall.,2024-09-15,2024-09,37,25,15,Sunday
+R0247,2024-01-12 09:31:00,45-54,Female,West,Master'S,Employed,Python,5,Youtube,Yes,Outstanding visualizations!,2024-01-12,2024-01,2,27,9,Friday
+R0248,2024-09-28 07:37:00,35-44,Female,East,Bachelor'S,Employed,Python,4,Instagram,Yes,Sometimes crashes on large data.,2024-09-28,2024-09,39,32,7,Saturday
+R0249,2024-06-04 20:07:00,18-24,Male,West,Master'S,Self-Employed,Python,3,Youtube,Yes,The interface could be simpler.,2024-06-04,2024-06,23,31,20,Tuesday
+R0250,2024-05-01 03:25:00,18-24,Male,East,Master'S,Employed,Power Bi,4,Linkedin,Maybe,No feedback provided,2024-05-01,2024-05,18,20,3,Wednesday
+R0251,2024-05-15 17:27:00,45-54,Male,North,Bachelor'S,Self-Employed,Python,4,Linkedin,Yes,Sometimes crashes on large data.,2024-05-15,2024-05,20,32,17,Wednesday
+R0252,2024-08-07 04:40:00,55+,Male,North,Master'S,Student,Sql,4,Instagram,Yes,Very useful and informative!,2024-08-07,2024-08,32,28,4,Wednesday
+R0253,2024-08-15 21:16:00,18-24,Female,North,Master'S,Employed,Excel,3,Twitter/X,Yes,Great experience overall.,2024-08-15,2024-08,33,25,21,Thursday
+R0254,2024-07-19 00:52:00,35-44,Male,South,Bachelor'S,Student,Sql,5,Instagram,No,Would recommend to others!,2024-07-19,2024-07,29,26,0,Friday
+R0255,2024-07-30 12:27:00,45-54,Male,North,Bachelor'S,Employed,Sql,4,Youtube,Yes,Too advanced for beginners.,2024-07-30,2024-07,31,27,12,Tuesday
+R0256,2024-08-27 12:45:00,45-54,Female,East,Bachelor'S,Employed,R,2,Linkedin,Maybe,Needs more practice datasets.,2024-08-27,2024-08,35,29,12,Tuesday
+R0257,2024-02-04 05:17:00,55+,Female,South,Master'S,Self-Employed,Python,5,Twitter/X,Maybe,Good but could add more tutorials.,2024-02-04,2024-02,5,34,5,Sunday
+R0258,2024-09-12 04:46:00,35-44,Female,Central,Not Specified,Student,Python,2,Twitter/X,Yes,Good but could add more tutorials.,2024-09-12,2024-09,37,34,4,Thursday
+R0259,2024-01-10 23:29:00,25-34,Male,North,Phd,Employed,Python,5,Instagram,No,Perfect for data science learners.,2024-01-10,2024-01,2,34,23,Wednesday
+R0260,2024-08-29 12:04:00,25-34,Male,South,Master'S,Employed,Excel,5,Youtube,Yes,Intuitive and beginner friendly.,2024-08-29,2024-08,35,32,12,Thursday
+R0261,2024-04-28 23:32:00,25-34,Male,West,Bachelor'S,Student,Python,5,Youtube,Yes,Needs improvement in documentation.,2024-04-28,2024-04,17,35,23,Sunday
+R0262,2024-03-05 17:31:00,35-44,Male,East,Not Specified,Student,Python,5,Youtube,Maybe,Too advanced for beginners.,2024-03-05,2024-03,10,27,17,Tuesday
+R0263,2024-08-26 16:10:00,35-44,Female,North,Not Specified,Student,R,3,Youtube,Yes,No feedback provided,2024-08-26,2024-08,35,20,16,Monday
+R0264,2024-12-06 21:58:00,18-24,Female,Central,Bachelor'S,Student,Power Bi,5,Youtube,Yes,Very useful and informative!,2024-12-06,2024-12,49,28,21,Friday
+R0265,2024-10-09 16:12:00,45-54,Female,Central,Phd,Student,Python,4,Linkedin,Yes,Intuitive and beginner friendly.,2024-10-09,2024-10,41,32,16,Wednesday
+R0266,2024-04-07 08:34:00,35-44,Female,South,Bachelor'S,Student,Python,5,Youtube,Yes,Some features are missing.,2024-04-07,2024-04,14,26,8,Sunday
+R0267,2024-11-06 05:27:00,25-34,Male,South,Bachelor'S,Student,Python,5,Instagram,Maybe,Outstanding visualizations!,2024-11-06,2024-11,45,27,5,Wednesday
+R0269,2024-09-15 20:22:00,25-34,Male,West,Master'S,Employed,Excel,5,Linkedin,Maybe,Needs more practice datasets.,2024-09-15,2024-09,37,29,20,Sunday
+R0270,2024-02-22 04:09:00,18-24,Female,East,Bachelor'S,Unemployed,Python,3,Youtube,Yes,Sometimes crashes on large data.,2024-02-22,2024-02,8,32,4,Thursday
+R0271,2024-03-23 16:20:00,18-24,Female,Central,Master'S,Employed,Python,5,Youtube,Maybe,Good but could add more tutorials.,2024-03-23,2024-03,12,34,16,Saturday
+R0272,2024-03-18 08:45:00,18-24,Male,South,Bachelor'S,Self-Employed,Python,4,Linkedin,Yes,Loved the real-world examples.,2024-03-18,2024-03,12,30,8,Monday
+R0273,2024-01-01 18:44:00,18-24,Male,East,Master'S,Self-Employed,Python,5,Youtube,Yes,Perfect for data science learners.,2024-01-01,2024-01,1,34,18,Monday
+R0274,2024-07-23 03:00:00,25-34,Non-Binary,South,Master'S,Employed,Sql,4,Reddit,Maybe,Excellent content quality.,2024-07-23,2024-07,30,26,3,Tuesday
+R0275,2024-10-14 01:27:00,25-34,Male,West,Master'S,Employed,Tableau,3,Linkedin,Yes,Perfect for data science learners.,2024-10-14,2024-10,42,34,1,Monday
+R0276,2024-04-04 07:38:00,18-24,Male,East,Master'S,Self-Employed,R,4,Linkedin,Yes,Needs improvement in documentation.,2024-04-04,2024-04,14,35,7,Thursday
+R0278,2024-04-27 02:58:00,18-24,Female,South,Bachelor'S,Student,Python,5,Linkedin,No,Sometimes crashes on large data.,2024-04-27,2024-04,17,32,2,Saturday
+R0279,2024-11-01 11:00:00,45-54,Female,South,Phd,Employed,Excel,3,Twitter/X,Yes,No feedback provided,2024-11-01,2024-11,44,20,11,Friday
+R0280,2024-02-23 11:04:00,55+,Female,East,Bachelor'S,Employed,Power Bi,4,Linkedin,Maybe,Very helpful for my career.,2024-02-23,2024-02,8,27,11,Friday
+R0281,2024-08-09 16:47:00,18-24,Male,West,Phd,Student,R,3,Instagram,Yes,Needs improvement in documentation.,2024-08-09,2024-08,32,35,16,Friday
+R0282,2024-09-11 14:22:00,25-34,Female,East,Bachelor'S,Unemployed,Tableau,5,Youtube,Yes,Needs improvement in documentation.,2024-09-11,2024-09,37,35,14,Wednesday
+R0283,2024-07-25 04:20:00,18-24,Male,North,Master'S,Employed,Python,4,Twitter/X,Maybe,Clean UI and fast results.,2024-07-25,2024-07,30,26,4,Thursday
+R0284,2024-03-06 10:50:00,35-44,Female,Central,Master'S,Employed,Python,2,Youtube,No,Good but could add more tutorials.,2024-03-06,2024-03,10,34,10,Wednesday
+R0285,2024-04-12 05:59:00,35-44,Female,North,Phd,Unemployed,Python,3,Youtube,Maybe,Helped me land my internship!,2024-04-12,2024-04,15,29,5,Friday
+R0286,2024-08-13 05:49:00,18-24,Male,Central,Bachelor'S,Employed,R,2,Youtube,Maybe,Helped me land my internship!,2024-08-13,2024-08,33,29,5,Tuesday
+R0287,2024-04-07 17:29:00,25-34,Male,North,Master'S,Unemployed,Excel,4,Twitter/X,Yes,Too advanced for beginners.,2024-04-07,2024-04,14,27,17,Sunday
+R0288,2024-11-30 18:33:00,18-24,Male,West,Bachelor'S,Employed,Sql,2,Linkedin,Yes,Needs improvement in documentation.,2024-11-30,2024-11,48,35,18,Saturday
+R0289,2024-11-03 05:32:00,18-24,Male,North,High School,Student,Excel,2,Twitter/X,Yes,Helped me land my internship!,2024-11-03,2024-11,44,29,5,Sunday
+R0290,2024-11-30 22:41:00,35-44,Male,Central,Master'S,Self-Employed,Power Bi,5,Linkedin,No,Great experience overall.,2024-11-30,2024-11,48,25,22,Saturday
+R0291,2024-02-20 16:04:00,25-34,Female,East,Master'S,Employed,Tableau,5,Youtube,Maybe,Too advanced for beginners.,2024-02-20,2024-02,8,27,16,Tuesday
+R0292,2024-10-11 03:09:00,35-44,Female,North,Phd,Self-Employed,Python,4,Instagram,Yes,Great experience overall.,2024-10-11,2024-10,41,25,3,Friday
+R0293,2024-07-02 16:09:00,25-34,Male,South,Bachelor'S,Unemployed,R,5,Twitter/X,Yes,Looking forward to future updates.,2024-07-02,2024-07,27,34,16,Tuesday
+R0294,2024-09-29 19:23:00,55+,Male,North,Bachelor'S,Self-Employed,Python,1,Linkedin,Yes,Great experience overall.,2024-09-29,2024-09,39,25,19,Sunday
+R0295,2024-03-09 01:05:00,18-24,Male,North,High School,Employed,Excel,4,Youtube,Maybe,Would recommend to others!,2024-03-09,2024-03,10,26,1,Saturday
+R0296,2024-02-22 01:12:00,25-34,Female,Central,Bachelor'S,Self-Employed,Sql,4,Reddit,Yes,Intuitive and beginner friendly.,2024-02-22,2024-02,8,32,1,Thursday
+R0297,2024-05-05 10:42:00,35-44,Male,East,Bachelor'S,Employed,Python,4,Instagram,Yes,The interface could be simpler.,2024-05-05,2024-05,18,31,10,Sunday
+R0298,2024-08-27 10:50:00,25-34,Female,West,Master'S,Employed,Tableau,4,Youtube,Yes,Clean UI and fast results.,2024-08-27,2024-08,35,26,10,Tuesday
+R0299,2024-04-20 22:54:00,55+,Female,West,Bachelor'S,Self-Employed,Excel,4,Linkedin,Maybe,Would recommend to others!,2024-04-20,2024-04,16,26,22,Saturday
+R0300,2024-12-01 10:53:00,35-44,Female,West,Phd,Student,Excel,4,Twitter/X,No,Clean UI and fast results.,2024-12-01,2024-12,48,26,10,Sunday
+R0302,2024-07-02 02:31:00,35-44,Male,South,Master'S,Self-Employed,R,2,Instagram,Yes,Needs improvement in documentation.,2024-07-02,2024-07,27,35,2,Tuesday
+R0303,2024-07-13 17:57:00,55+,Non-Binary,West,Phd,Employed,Python,3,Reddit,Yes,Looking forward to future updates.,2024-07-13,2024-07,28,34,17,Saturday
+R0304,2024-02-20 18:20:00,45-54,Male,Central,Master'S,Employed,Python,3,Linkedin,No,Great experience overall.,2024-02-20,2024-02,8,25,18,Tuesday
+R0305,2024-01-05 17:27:00,35-44,Male,South,Bachelor'S,Self-Employed,Python,3,Linkedin,Maybe,Needs more practice datasets.,2024-01-05,2024-01,1,29,17,Friday
+R0306,2024-06-18 21:20:00,35-44,Female,South,Bachelor'S,Employed,Excel,4,Reddit,Yes,Clean UI and fast results.,2024-06-18,2024-06,25,26,21,Tuesday
+R0307,2024-11-21 00:04:00,18-24,Non-Binary,East,Bachelor'S,Self-Employed,Python,2,Linkedin,Yes,Clean UI and fast results.,2024-11-21,2024-11,47,26,0,Thursday
+R0308,2024-08-20 11:25:00,18-24,Female,Central,Not Specified,Student,Power Bi,5,Reddit,Yes,Helped me land my internship!,2024-08-20,2024-08,34,29,11,Tuesday
+R0309,2024-02-15 01:48:00,25-34,Male,South,Master'S,Student,R,3,Reddit,Yes,Very helpful for my career.,2024-02-15,2024-02,7,27,1,Thursday
+R0310,2024-03-18 12:26:00,18-24,Male,South,Bachelor'S,Student,Excel,3,Linkedin,Maybe,Some features are missing.,2024-03-18,2024-03,12,26,12,Monday
+R0311,2024-03-13 14:56:00,25-34,Non-Binary,Central,Master'S,Employed,R,4,Twitter/X,Yes,Perfect for data science learners.,2024-03-13,2024-03,11,34,14,Wednesday
+R0312,2024-08-01 14:55:00,18-24,Male,North,Master'S,Employed,Excel,1,Linkedin,Yes,Very helpful for my career.,2024-08-01,2024-08,31,27,14,Thursday
+R0313,2024-12-15 10:47:00,25-34,Female,North,High School,Self-Employed,Sql,4,Instagram,Yes,Would recommend to others!,2024-12-15,2024-12,50,26,10,Sunday
+R0314,2024-03-01 16:25:00,35-44,Female,East,Phd,Employed,Python,4,Linkedin,Yes,Some features are missing.,2024-03-01,2024-03,9,26,16,Friday
+R0315,2024-10-18 00:07:00,55+,Female,Central,Bachelor'S,Employed,Python,3,Linkedin,Yes,Intuitive and beginner friendly.,2024-10-18,2024-10,42,32,0,Friday
+R0316,2024-04-22 02:51:00,18-24,Male,South,Bachelor'S,Student,Tableau,1,Instagram,Yes,Loved the real-world examples.,2024-04-22,2024-04,17,30,2,Monday
+R0317,2024-07-25 14:55:00,25-34,Male,East,Master'S,Employed,Python,4,Instagram,Yes,Excellent content quality.,2024-07-25,2024-07,30,26,14,Thursday
+R0318,2024-08-01 13:25:00,45-54,Male,East,High School,Employed,Python,2,Reddit,No,Outstanding visualizations!,2024-08-01,2024-08,31,27,13,Thursday
+R0320,2024-08-03 01:44:00,45-54,Male,West,Bachelor'S,Student,Python,3,Youtube,Yes,Great experience overall.,2024-08-03,2024-08,31,25,1,Saturday
+R0321,2024-06-02 13:58:00,25-34,Female,East,Bachelor'S,Student,Excel,3,Twitter/X,Maybe,Very useful and informative!,2024-06-02,2024-06,22,28,13,Sunday
+R0322,2024-11-07 18:06:00,25-34,Male,East,Phd,Student,Python,4,Youtube,Yes,Outstanding visualizations!,2024-11-07,2024-11,45,27,18,Thursday
+R0323,2024-01-03 14:22:00,55+,Prefer Not To Say,East,Bachelor'S,Employed,Power Bi,4,Instagram,Maybe,Looking forward to future updates.,2024-01-03,2024-01,1,34,14,Wednesday
+R0324,2024-08-25 10:46:00,18-24,Male,East,Bachelor'S,Student,Tableau,4,Youtube,Yes,Clean UI and fast results.,2024-08-25,2024-08,34,26,10,Sunday
+R0325,2024-09-30 05:34:00,35-44,Male,East,Bachelor'S,Employed,Excel,2,Reddit,Yes,The interface could be simpler.,2024-09-30,2024-09,40,31,5,Monday
+R0326,2024-01-15 22:36:00,45-54,Male,Central,Phd,Self-Employed,Excel,3,Instagram,Yes,Great experience overall.,2024-01-15,2024-01,3,25,22,Monday
+R0327,2024-01-28 09:38:00,18-24,Female,North,Bachelor'S,Employed,Power Bi,5,Twitter/X,Yes,Sometimes crashes on large data.,2024-01-28,2024-01,4,32,9,Sunday
+R0328,2024-09-29 06:21:00,35-44,Female,Central,Bachelor'S,Unemployed,Python,4,Youtube,Yes,Perfect for data science learners.,2024-09-29,2024-09,39,34,6,Sunday
+R0329,2024-05-05 11:24:00,55+,Female,Central,High School,Employed,Power Bi,5,Reddit,Maybe,Helped me land my internship!,2024-05-05,2024-05,18,29,11,Sunday
+R0330,2024-05-24 12:19:00,18-24,Male,South,High School,Employed,Tableau,4,Youtube,Yes,Some features are missing.,2024-05-24,2024-05,21,26,12,Friday
+R0331,2024-01-25 03:09:00,45-54,Male,East,Master'S,Unemployed,Tableau,4,Instagram,Yes,No feedback provided,2024-01-25,2024-01,4,20,3,Thursday
+R0332,2024-03-07 08:44:00,35-44,Female,East,Master'S,Student,Excel,4,Instagram,Yes,A bit slow but accurate.,2024-03-07,2024-03,10,24,8,Thursday
+R0333,2024-05-25 14:35:00,35-44,Male,North,Bachelor'S,Unemployed,Python,3,Linkedin,Yes,No feedback provided,2024-05-25,2024-05,21,20,14,Saturday
+R0334,2024-04-20 21:33:00,35-44,Male,South,Master'S,Student,R,4,Youtube,Yes,Would recommend to others!,2024-04-20,2024-04,16,26,21,Saturday
+R0335,2024-04-20 07:39:00,18-24,Prefer Not To Say,North,Bachelor'S,Employed,Tableau,4,Linkedin,Yes,A bit slow but accurate.,2024-04-20,2024-04,16,24,7,Saturday
+R0336,2024-08-23 18:41:00,55+,Prefer Not To Say,South,Phd,Student,Python,3,Youtube,Maybe,Excellent content quality.,2024-08-23,2024-08,34,26,18,Friday
+R0337,2024-04-10 05:51:00,55+,Non-Binary,West,Phd,Employed,Tableau,3,Linkedin,Maybe,Too advanced for beginners.,2024-04-10,2024-04,15,27,5,Wednesday
+R0338,2024-10-08 01:58:00,35-44,Female,South,Bachelor'S,Employed,Python,5,Linkedin,Yes,No feedback provided,2024-10-08,2024-10,41,20,1,Tuesday
+R0339,2024-11-10 12:05:00,45-54,Male,West,Master'S,Employed,Python,5,Instagram,Yes,Sometimes crashes on large data.,2024-11-10,2024-11,45,32,12,Sunday
+R0340,2024-08-16 00:52:00,35-44,Male,East,Master'S,Employed,Python,4,Youtube,Maybe,Excellent content quality.,2024-08-16,2024-08,33,26,0,Friday
+R0341,2024-05-29 20:05:00,25-34,Female,Central,Bachelor'S,Employed,Python,3,Linkedin,Maybe,Looking forward to future updates.,2024-05-29,2024-05,22,34,20,Wednesday
+R0342,2024-03-10 22:47:00,35-44,Female,East,Bachelor'S,Student,R,3,Instagram,Yes,Helped me land my internship!,2024-03-10,2024-03,10,29,22,Sunday
+R0343,2024-01-04 10:29:00,25-34,Male,North,Bachelor'S,Student,Python,4,Instagram,Maybe,Very useful and informative!,2024-01-04,2024-01,1,28,10,Thursday
+R0344,2024-04-04 23:54:00,35-44,Male,West,Master'S,Unemployed,Sql,3,Linkedin,Yes,Sometimes crashes on large data.,2024-04-04,2024-04,14,32,23,Thursday
+R0346,2024-08-30 07:36:00,25-34,Female,East,Master'S,Self-Employed,Python,3,Youtube,Yes,The interface could be simpler.,2024-08-30,2024-08,35,31,7,Friday
+R0347,2024-02-05 23:30:00,18-24,Female,Central,Master'S,Self-Employed,Excel,4,Twitter/X,Yes,Loved the real-world examples.,2024-02-05,2024-02,6,30,23,Monday
+R0348,2024-01-06 01:19:00,18-24,Female,North,Master'S,Employed,Power Bi,4,Linkedin,Maybe,Some features are missing.,2024-01-06,2024-01,1,26,1,Saturday
+R0349,2024-08-07 10:03:00,25-34,Male,South,Master'S,Employed,Tableau,5,Youtube,Yes,The interface could be simpler.,2024-08-07,2024-08,32,31,10,Wednesday
+R0350,2024-11-30 05:53:00,35-44,Prefer Not To Say,West,Master'S,Student,Python,4,Reddit,Yes,The interface could be simpler.,2024-11-30,2024-11,48,31,5,Saturday
+R0351,2024-04-03 23:37:00,35-44,Female,Central,Bachelor'S,Student,Power Bi,4,Twitter/X,Yes,Sometimes crashes on large data.,2024-04-03,2024-04,14,32,23,Wednesday
+R0352,2024-03-02 01:14:00,35-44,Male,West,Bachelor'S,Student,Tableau,5,Twitter/X,Maybe,Loved the real-world examples.,2024-03-02,2024-03,9,30,1,Saturday
+R0353,2024-07-21 07:25:00,25-34,Male,South,Master'S,Employed,Python,1,Youtube,Maybe,Some features are missing.,2024-07-21,2024-07,29,26,7,Sunday
+R0354,2024-06-21 11:04:00,35-44,Male,West,High School,Employed,Python,5,Reddit,No,Excellent content quality.,2024-06-21,2024-06,25,26,11,Friday
+R0355,2024-11-21 21:03:00,25-34,Male,South,Master'S,Employed,Excel,2,Youtube,Yes,Looking forward to future updates.,2024-11-21,2024-11,47,34,21,Thursday
+R0356,2024-10-01 19:32:00,25-34,Non-Binary,West,Bachelor'S,Employed,Python,5,Instagram,Maybe,Perfect for data science learners.,2024-10-01,2024-10,40,34,19,Tuesday
+R0357,2024-01-20 16:11:00,35-44,Male,Central,Bachelor'S,Employed,Power Bi,4,Twitter/X,Yes,Very helpful for my career.,2024-01-20,2024-01,3,27,16,Saturday
+R0358,2024-02-16 00:25:00,45-54,Female,West,Master'S,Employed,R,3,Youtube,Yes,Perfect for data science learners.,2024-02-16,2024-02,7,34,0,Friday
+R0359,2024-05-21 05:36:00,25-34,Male,Central,Bachelor'S,Self-Employed,Power Bi,5,Linkedin,No,Some features are missing.,2024-05-21,2024-05,21,26,5,Tuesday
+R0360,2024-05-18 03:12:00,18-24,Male,North,Bachelor'S,Student,Excel,1,Instagram,Yes,Helped me land my internship!,2024-05-18,2024-05,20,29,3,Saturday
+R0361,2024-09-15 00:05:00,18-24,Male,West,Bachelor'S,Student,Python,3,Youtube,Yes,Good but could add more tutorials.,2024-09-15,2024-09,37,34,0,Sunday
+R0362,2024-06-26 23:09:00,18-24,Male,Central,Master'S,Employed,Python,4,Twitter/X,Yes,Some features are missing.,2024-06-26,2024-06,26,26,23,Wednesday
+R0363,2024-09-17 22:09:00,35-44,Female,North,High School,Employed,Excel,4,Instagram,Yes,Needs improvement in documentation.,2024-09-17,2024-09,38,35,22,Tuesday
+R0364,2024-06-20 01:12:00,25-34,Non-Binary,Central,Phd,Employed,Tableau,4,Twitter/X,Maybe,Great experience overall.,2024-06-20,2024-06,25,25,1,Thursday
+R0365,2024-06-16 01:19:00,25-34,Female,South,Bachelor'S,Student,Tableau,1,Linkedin,Yes,Needs more practice datasets.,2024-06-16,2024-06,24,29,1,Sunday
+R0366,2024-11-16 04:08:00,25-34,Female,West,Phd,Employed,Python,2,Instagram,No,Some features are missing.,2024-11-16,2024-11,46,26,4,Saturday
+R0367,2024-09-29 08:10:00,18-24,Male,West,Phd,Student,Python,2,Youtube,Yes,Needs improvement in documentation.,2024-09-29,2024-09,39,35,8,Sunday
+R0368,2024-02-07 22:34:00,25-34,Male,West,Bachelor'S,Student,Python,3,Linkedin,Yes,Very useful and informative!,2024-02-07,2024-02,6,28,22,Wednesday
+R0369,2024-04-03 16:04:00,18-24,Male,North,Bachelor'S,Employed,Excel,4,Linkedin,Yes,Very helpful for my career.,2024-04-03,2024-04,14,27,16,Wednesday
+R0370,2024-11-13 11:49:00,25-34,Female,East,Bachelor'S,Employed,Python,5,Reddit,Maybe,Loved the real-world examples.,2024-11-13,2024-11,46,30,11,Wednesday
+R0371,2024-11-29 20:55:00,18-24,Male,East,Master'S,Self-Employed,R,5,Linkedin,Yes,Some features are missing.,2024-11-29,2024-11,48,26,20,Friday
+R0372,2024-05-16 01:11:00,45-54,Male,Central,High School,Self-Employed,Excel,5,Linkedin,Maybe,Too advanced for beginners.,2024-05-16,2024-05,20,27,1,Thursday
+R0373,2024-02-04 00:39:00,18-24,Female,South,High School,Employed,Sql,3,Reddit,No,Outstanding visualizations!,2024-02-04,2024-02,5,27,0,Sunday
+R0375,2024-11-15 07:10:00,25-34,Male,West,Bachelor'S,Student,Python,3,Twitter/X,Yes,Needs more practice datasets.,2024-11-15,2024-11,46,29,7,Friday
+R0376,2024-12-26 04:13:00,45-54,Male,South,Bachelor'S,Employed,Excel,3,Youtube,Maybe,Sometimes crashes on large data.,2024-12-26,2024-12,52,32,4,Thursday
+R0377,2024-11-11 02:20:00,35-44,Non-Binary,West,Master'S,Employed,Excel,4,Linkedin,Maybe,Very useful and informative!,2024-11-11,2024-11,46,28,2,Monday
+R0378,2024-06-13 04:18:00,35-44,Female,West,Phd,Employed,Python,2,Youtube,Yes,The interface could be simpler.,2024-06-13,2024-06,24,31,4,Thursday
+R0379,2024-03-18 03:24:00,35-44,Female,Central,Bachelor'S,Employed,Power Bi,3,Twitter/X,Yes,Great experience overall.,2024-03-18,2024-03,12,25,3,Monday
+R0380,2024-08-24 09:24:00,25-34,Male,East,Bachelor'S,Student,Power Bi,5,Youtube,No,Loved the real-world examples.,2024-08-24,2024-08,34,30,9,Saturday
+R0381,2024-10-22 07:38:00,25-34,Prefer Not To Say,East,Bachelor'S,Employed,Python,4,Twitter/X,No,Sometimes crashes on large data.,2024-10-22,2024-10,43,32,7,Tuesday
+R0382,2024-04-13 13:31:00,25-34,Female,North,Master'S,Self-Employed,Python,4,Twitter/X,Yes,Needs improvement in documentation.,2024-04-13,2024-04,15,35,13,Saturday
+R0383,2024-06-27 05:32:00,35-44,Male,North,Phd,Self-Employed,R,1,Instagram,Maybe,No feedback provided,2024-06-27,2024-06,26,20,5,Thursday
+R0384,2024-01-23 14:32:00,18-24,Female,North,Master'S,Employed,Tableau,3,Instagram,Maybe,Clean UI and fast results.,2024-01-23,2024-01,4,26,14,Tuesday
+R0385,2024-06-01 16:32:00,25-34,Male,North,Phd,Employed,Python,5,Youtube,Yes,Sometimes crashes on large data.,2024-06-01,2024-06,22,32,16,Saturday
+R0386,2024-11-04 07:39:00,35-44,Female,West,High School,Employed,Excel,3,Twitter/X,Maybe,Loved the real-world examples.,2024-11-04,2024-11,45,30,7,Monday
+R0388,2024-05-13 02:06:00,45-54,Male,East,Master'S,Student,Python,1,Instagram,Yes,Loved the real-world examples.,2024-05-13,2024-05,20,30,2,Monday
+R0389,2024-06-27 07:41:00,35-44,Prefer Not To Say,Central,Bachelor'S,Employed,Excel,4,Twitter/X,Yes,Needs improvement in documentation.,2024-06-27,2024-06,26,35,7,Thursday
+R0390,2024-01-15 14:28:00,55+,Female,Central,Phd,Employed,Sql,1,Youtube,Yes,Excellent content quality.,2024-01-15,2024-01,3,26,14,Monday
+R0391,2024-10-15 19:29:00,18-24,Female,Central,High School,Unemployed,Python,5,Youtube,Maybe,A bit slow but accurate.,2024-10-15,2024-10,42,24,19,Tuesday
+R0392,2024-08-18 03:28:00,25-34,Male,West,Master'S,Employed,Python,5,Twitter/X,Yes,Needs improvement in documentation.,2024-08-18,2024-08,33,35,3,Sunday
+R0393,2024-02-07 00:36:00,25-34,Male,East,Bachelor'S,Employed,R,5,Reddit,Yes,A bit slow but accurate.,2024-02-07,2024-02,6,24,0,Wednesday
+R0394,2024-10-15 03:21:00,25-34,Male,East,Bachelor'S,Employed,Power Bi,3,Youtube,Yes,Perfect for data science learners.,2024-10-15,2024-10,42,34,3,Tuesday
+R0395,2024-11-17 09:04:00,45-54,Female,North,Master'S,Employed,Sql,5,Twitter/X,Yes,Would recommend to others!,2024-11-17,2024-11,46,26,9,Sunday
+R0396,2024-05-02 09:32:00,18-24,Male,South,Bachelor'S,Employed,R,4,Twitter/X,Yes,The interface could be simpler.,2024-05-02,2024-05,18,31,9,Thursday
+R0397,2024-04-27 05:12:00,35-44,Female,Central,Bachelor'S,Student,Tableau,4,Reddit,No,A bit slow but accurate.,2024-04-27,2024-04,17,24,5,Saturday
+R0398,2024-06-07 14:35:00,25-34,Female,West,Bachelor'S,Employed,Excel,4,Twitter/X,Yes,Sometimes crashes on large data.,2024-06-07,2024-06,23,32,14,Friday
+R0399,2024-12-30 23:51:00,35-44,Male,North,Master'S,Self-Employed,Excel,1,Youtube,Maybe,Needs more practice datasets.,2024-12-30,2024-12,1,29,23,Monday
+R0400,2024-07-02 14:28:00,35-44,Female,East,High School,Employed,Python,2,Twitter/X,Maybe,Looking forward to future updates.,2024-07-02,2024-07,27,34,14,Tuesday
+R0401,2024-05-15 04:28:00,25-34,Male,West,Bachelor'S,Student,Python,5,Twitter/X,Yes,Loved the real-world examples.,2024-05-15,2024-05,20,30,4,Wednesday
+R0402,2024-02-16 03:11:00,25-34,Non-Binary,North,Phd,Employed,Python,3,Linkedin,Maybe,Would recommend to others!,2024-02-16,2024-02,7,26,3,Friday
+R0403,2024-06-21 01:26:00,25-34,Female,South,Master'S,Self-Employed,Excel,4,Instagram,Yes,Too advanced for beginners.,2024-06-21,2024-06,25,27,1,Friday
+R0404,2024-04-04 18:50:00,18-24,Male,Central,Bachelor'S,Student,Python,4,Reddit,Yes,Too advanced for beginners.,2024-04-04,2024-04,14,27,18,Thursday
+R0405,2024-10-18 10:26:00,25-34,Male,South,Master'S,Self-Employed,Power Bi,5,Twitter/X,Yes,Needs more practice datasets.,2024-10-18,2024-10,42,29,10,Friday
+R0406,2024-03-09 19:10:00,18-24,Male,North,Master'S,Self-Employed,Python,5,Twitter/X,Yes,Very useful and informative!,2024-03-09,2024-03,10,28,19,Saturday
+R0407,2024-09-10 09:39:00,25-34,Female,East,Master'S,Employed,Python,5,Reddit,Yes,Too advanced for beginners.,2024-09-10,2024-09,37,27,9,Tuesday
+R0409,2024-01-23 14:25:00,25-34,Female,East,Bachelor'S,Self-Employed,Excel,3,Twitter/X,Yes,Needs more practice datasets.,2024-01-23,2024-01,4,29,14,Tuesday
+R0410,2024-10-28 10:11:00,35-44,Male,South,Bachelor'S,Self-Employed,Python,4,Youtube,No,Would recommend to others!,2024-10-28,2024-10,44,26,10,Monday
+R0411,2024-08-05 12:39:00,18-24,Male,South,Not Specified,Employed,Python,1,Youtube,Yes,Some features are missing.,2024-08-05,2024-08,32,26,12,Monday
+R0412,2024-07-28 00:46:00,35-44,Male,East,Not Specified,Student,Sql,1,Linkedin,Maybe,Too advanced for beginners.,2024-07-28,2024-07,30,27,0,Sunday
+R0413,2024-04-13 10:11:00,25-34,Female,East,High School,Student,Python,4,Instagram,Yes,The interface could be simpler.,2024-04-13,2024-04,15,31,10,Saturday
+R0414,2024-12-21 15:03:00,25-34,Female,West,Master'S,Employed,Python,4,Instagram,Yes,Intuitive and beginner friendly.,2024-12-21,2024-12,51,32,15,Saturday
+R0415,2024-05-12 23:36:00,45-54,Male,North,Bachelor'S,Student,Power Bi,5,Instagram,Yes,Needs improvement in documentation.,2024-05-12,2024-05,19,35,23,Sunday
+R0416,2024-11-23 09:48:00,18-24,Male,Central,Not Specified,Employed,Python,3,Twitter/X,Yes,Good but could add more tutorials.,2024-11-23,2024-11,47,34,9,Saturday
+R0417,2024-04-01 08:53:00,35-44,Female,North,Master'S,Self-Employed,R,3,Instagram,Yes,Would recommend to others!,2024-04-01,2024-04,14,26,8,Monday
+R0418,2024-02-20 13:39:00,35-44,Female,South,Bachelor'S,Self-Employed,R,2,Linkedin,Maybe,Perfect for data science learners.,2024-02-20,2024-02,8,34,13,Tuesday
+R0419,2024-10-23 21:10:00,25-34,Female,North,High School,Employed,Python,5,Instagram,Yes,Outstanding visualizations!,2024-10-23,2024-10,43,27,21,Wednesday
+R0420,2024-09-13 13:36:00,18-24,Female,South,Master'S,Self-Employed,Python,5,Linkedin,No,A bit slow but accurate.,2024-09-13,2024-09,37,24,13,Friday
+R0422,2024-06-30 22:56:00,45-54,Male,East,Master'S,Employed,Python,5,Youtube,Maybe,Would recommend to others!,2024-06-30,2024-06,26,26,22,Sunday
+R0423,2024-01-01 21:54:00,25-34,Female,North,Master'S,Student,Python,4,Youtube,Yes,Would recommend to others!,2024-01-01,2024-01,1,26,21,Monday
+R0424,2024-05-28 14:08:00,25-34,Female,West,Bachelor'S,Employed,Tableau,4,Instagram,Yes,Very useful and informative!,2024-05-28,2024-05,22,28,14,Tuesday
+R0425,2024-11-04 08:09:00,25-34,Male,North,Master'S,Employed,R,3,Linkedin,Maybe,Perfect for data science learners.,2024-11-04,2024-11,45,34,8,Monday
+R0426,2024-11-08 20:25:00,35-44,Female,West,Bachelor'S,Employed,R,4,Linkedin,No,Intuitive and beginner friendly.,2024-11-08,2024-11,45,32,20,Friday
+R0427,2024-10-17 19:24:00,18-24,Female,Central,Bachelor'S,Employed,Power Bi,4,Twitter/X,Yes,Very helpful for my career.,2024-10-17,2024-10,42,27,19,Thursday
+R0428,2024-03-30 10:37:00,25-34,Female,South,High School,Student,Excel,4,Linkedin,Yes,Some features are missing.,2024-03-30,2024-03,13,26,10,Saturday
+R0429,2024-07-28 01:26:00,35-44,Female,East,Bachelor'S,Employed,Python,5,Twitter/X,Yes,Great experience overall.,2024-07-28,2024-07,30,25,1,Sunday
+R0430,2024-01-17 10:58:00,55+,Male,South,Phd,Self-Employed,Sql,5,Linkedin,Yes,Some features are missing.,2024-01-17,2024-01,3,26,10,Wednesday
+R0431,2024-12-29 18:53:00,18-24,Female,North,Bachelor'S,Employed,Python,5,Youtube,No,A bit slow but accurate.,2024-12-29,2024-12,52,24,18,Sunday
+R0432,2024-05-31 06:51:00,25-34,Female,South,Bachelor'S,Unemployed,Python,5,Instagram,Yes,Helped me land my internship!,2024-05-31,2024-05,22,29,6,Friday
+R0433,2024-07-16 20:23:00,25-34,Female,West,Bachelor'S,Self-Employed,Tableau,4,Linkedin,Yes,Intuitive and beginner friendly.,2024-07-16,2024-07,29,32,20,Tuesday
+R0434,2024-06-09 16:28:00,35-44,Female,East,Bachelor'S,Unemployed,R,3,Youtube,Yes,Sometimes crashes on large data.,2024-06-09,2024-06,23,32,16,Sunday
+R0435,2024-03-03 10:21:00,25-34,Female,North,High School,Unemployed,R,2,Instagram,Yes,Very helpful for my career.,2024-03-03,2024-03,9,27,10,Sunday
+R0436,2024-06-02 17:20:00,25-34,Male,Central,Bachelor'S,Self-Employed,Python,4,Linkedin,No,Very useful and informative!,2024-06-02,2024-06,22,28,17,Sunday
+R0437,2024-02-18 06:16:00,45-54,Female,East,Master'S,Employed,Excel,5,Twitter/X,Maybe,The interface could be simpler.,2024-02-18,2024-02,7,31,6,Sunday
+R0438,2024-03-24 08:48:00,35-44,Female,Central,Bachelor'S,Student,Python,1,Twitter/X,Yes,No feedback provided,2024-03-24,2024-03,12,20,8,Sunday
+R0439,2024-05-27 21:21:00,25-34,Female,East,Bachelor'S,Employed,Power Bi,5,Youtube,Maybe,Too advanced for beginners.,2024-05-27,2024-05,22,27,21,Monday
+R0440,2024-03-03 07:48:00,45-54,Female,East,High School,Employed,Python,2,Linkedin,Yes,Clean UI and fast results.,2024-03-03,2024-03,9,26,7,Sunday
+R0441,2024-11-22 00:31:00,25-34,Female,North,Bachelor'S,Student,Power Bi,3,Instagram,Yes,Some features are missing.,2024-11-22,2024-11,47,26,0,Friday
+R0442,2024-05-20 22:50:00,25-34,Male,North,Master'S,Student,Excel,4,Instagram,Yes,Needs improvement in documentation.,2024-05-20,2024-05,21,35,22,Monday
+R0443,2024-07-29 16:44:00,18-24,Female,Central,High School,Unemployed,Tableau,3,Linkedin,Yes,The interface could be simpler.,2024-07-29,2024-07,31,31,16,Monday
+R0444,2024-10-12 15:39:00,55+,Male,South,Bachelor'S,Self-Employed,Excel,2,Youtube,Yes,Looking forward to future updates.,2024-10-12,2024-10,41,34,15,Saturday
+R0445,2024-01-19 17:00:00,18-24,Male,Central,Bachelor'S,Self-Employed,Excel,3,Youtube,Yes,Needs more practice datasets.,2024-01-19,2024-01,3,29,17,Friday
+R0446,2024-03-18 18:46:00,18-24,Female,East,Master'S,Employed,Python,5,Instagram,Maybe,A bit slow but accurate.,2024-03-18,2024-03,12,24,18,Monday
+R0448,2024-04-22 17:29:00,35-44,Male,North,Bachelor'S,Student,Python,4,Linkedin,No,Needs more practice datasets.,2024-04-22,2024-04,17,29,17,Monday
+R0449,2024-06-14 18:03:00,18-24,Male,North,Master'S,Student,Power Bi,4,Reddit,Yes,Looking forward to future updates.,2024-06-14,2024-06,24,34,18,Friday
+R0450,2024-09-20 22:38:00,18-24,Female,Central,Master'S,Student,Tableau,1,Linkedin,Maybe,Helped me land my internship!,2024-09-20,2024-09,38,29,22,Friday
+R0451,2024-05-10 09:09:00,18-24,Male,South,Master'S,Student,R,5,Linkedin,No,The interface could be simpler.,2024-05-10,2024-05,19,31,9,Friday
+R0452,2024-06-10 00:22:00,18-24,Male,South,Master'S,Unemployed,Python,1,Twitter/X,Yes,Intuitive and beginner friendly.,2024-06-10,2024-06,24,32,0,Monday
+R0453,2024-02-24 17:06:00,35-44,Male,South,Bachelor'S,Employed,R,5,Twitter/X,Maybe,Clean UI and fast results.,2024-02-24,2024-02,8,26,17,Saturday
+R0454,2024-12-14 07:00:00,35-44,Male,North,Bachelor'S,Student,Excel,4,Twitter/X,Yes,Perfect for data science learners.,2024-12-14,2024-12,50,34,7,Saturday
+R0455,2024-11-08 22:02:00,25-34,Male,East,High School,Student,R,5,Linkedin,Maybe,Some features are missing.,2024-11-08,2024-11,45,26,22,Friday
+R0456,2024-09-11 07:53:00,25-34,Male,North,Bachelor'S,Employed,Tableau,2,Instagram,Yes,Needs improvement in documentation.,2024-09-11,2024-09,37,35,7,Wednesday
+R0457,2024-09-05 14:36:00,35-44,Male,Central,Phd,Student,Sql,4,Instagram,Yes,Needs more practice datasets.,2024-09-05,2024-09,36,29,14,Thursday
+R0458,2024-03-07 18:32:00,18-24,Female,South,Bachelor'S,Unemployed,Python,3,Linkedin,Maybe,Very useful and informative!,2024-03-07,2024-03,10,28,18,Thursday
+R0460,2024-10-17 23:13:00,55+,Female,East,Master'S,Employed,R,4,Linkedin,Yes,Sometimes crashes on large data.,2024-10-17,2024-10,42,32,23,Thursday
+R0461,2024-10-14 23:45:00,35-44,Male,East,Bachelor'S,Employed,Python,3,Instagram,Maybe,Perfect for data science learners.,2024-10-14,2024-10,42,34,23,Monday
+R0462,2024-06-13 21:20:00,18-24,Male,Central,High School,Student,Python,4,Twitter/X,Yes,A bit slow but accurate.,2024-06-13,2024-06,24,24,21,Thursday
+R0464,2024-01-07 09:06:00,25-34,Male,North,Bachelor'S,Employed,Power Bi,3,Twitter/X,Yes,Great experience overall.,2024-01-07,2024-01,1,25,9,Sunday
+R0465,2024-06-09 22:20:00,25-34,Female,East,Master'S,Employed,R,5,Youtube,Yes,Very helpful for my career.,2024-06-09,2024-06,23,27,22,Sunday
+R0466,2024-05-26 15:18:00,18-24,Female,North,High School,Student,R,4,Linkedin,Maybe,Looking forward to future updates.,2024-05-26,2024-05,21,34,15,Sunday
+R0467,2024-02-05 17:01:00,18-24,Female,North,Bachelor'S,Employed,Power Bi,4,Reddit,Yes,Very helpful for my career.,2024-02-05,2024-02,6,27,17,Monday
+R0468,2024-10-29 04:19:00,18-24,Male,Central,Bachelor'S,Employed,Tableau,4,Twitter/X,Yes,The interface could be simpler.,2024-10-29,2024-10,44,31,4,Tuesday
+R0469,2024-01-11 09:01:00,55+,Male,West,Bachelor'S,Self-Employed,Python,5,Instagram,No,Excellent content quality.,2024-01-11,2024-01,2,26,9,Thursday
+R0470,2024-07-13 22:54:00,35-44,Female,Central,Master'S,Employed,Excel,3,Instagram,Maybe,Helped me land my internship!,2024-07-13,2024-07,28,29,22,Saturday
+R0471,2024-01-20 04:36:00,18-24,Male,East,Bachelor'S,Employed,R,4,Instagram,Yes,Excellent content quality.,2024-01-20,2024-01,3,26,4,Saturday
+R0472,2024-09-12 08:33:00,18-24,Female,East,Bachelor'S,Employed,Tableau,5,Youtube,Yes,Needs more practice datasets.,2024-09-12,2024-09,37,29,8,Thursday
+R0473,2024-02-22 11:34:00,35-44,Female,North,Phd,Employed,Excel,5,Youtube,Maybe,Very helpful for my career.,2024-02-22,2024-02,8,27,11,Thursday
+R0474,2024-12-07 11:23:00,18-24,Prefer Not To Say,South,Not Specified,Employed,Excel,4,Youtube,No,Intuitive and beginner friendly.,2024-12-07,2024-12,49,32,11,Saturday
+R0475,2024-03-21 09:29:00,18-24,Male,Central,High School,Employed,Python,4,Reddit,Yes,Excellent content quality.,2024-03-21,2024-03,12,26,9,Thursday
+R0476,2024-04-29 13:22:00,55+,Female,South,Bachelor'S,Employed,Tableau,5,Youtube,Yes,Sometimes crashes on large data.,2024-04-29,2024-04,18,32,13,Monday
+R0477,2024-05-07 16:49:00,18-24,Female,Central,Master'S,Self-Employed,Python,4,Twitter/X,Yes,Loved the real-world examples.,2024-05-07,2024-05,19,30,16,Tuesday
+R0478,2024-04-24 16:13:00,35-44,Male,West,Master'S,Employed,Python,1,Instagram,Yes,Perfect for data science learners.,2024-04-24,2024-04,17,34,16,Wednesday
+R0479,2024-01-09 07:01:00,55+,Male,North,Bachelor'S,Unemployed,Python,3,Twitter/X,Yes,Needs more practice datasets.,2024-01-09,2024-01,2,29,7,Tuesday
+R0480,2024-08-24 06:08:00,25-34,Female,East,Phd,Employed,Python,5,Linkedin,Maybe,Intuitive and beginner friendly.,2024-08-24,2024-08,34,32,6,Saturday
+R0481,2024-09-02 21:42:00,18-24,Male,West,Bachelor'S,Unemployed,Python,3,Youtube,Yes,Too advanced for beginners.,2024-09-02,2024-09,36,27,21,Monday
+R0482,2024-01-04 12:33:00,18-24,Male,South,Bachelor'S,Self-Employed,Power Bi,5,Instagram,No,Looking forward to future updates.,2024-01-04,2024-01,1,34,12,Thursday
+R0483,2024-08-02 04:10:00,45-54,Male,Central,Bachelor'S,Employed,Sql,4,Linkedin,Yes,Clean UI and fast results.,2024-08-02,2024-08,31,26,4,Friday
+R0484,2024-11-21 17:20:00,45-54,Female,East,High School,Self-Employed,Python,4,Linkedin,Maybe,Excellent content quality.,2024-11-21,2024-11,47,26,17,Thursday
+R0485,2024-02-11 03:40:00,35-44,Female,North,Master'S,Student,Python,2,Instagram,No,Intuitive and beginner friendly.,2024-02-11,2024-02,6,32,3,Sunday
+R0486,2024-02-03 16:36:00,18-24,Female,East,High School,Unemployed,Python,3,Twitter/X,Yes,Sometimes crashes on large data.,2024-02-03,2024-02,5,32,16,Saturday
+R0487,2024-06-01 05:57:00,45-54,Male,Central,High School,Employed,Python,5,Instagram,Yes,Very useful and informative!,2024-06-01,2024-06,22,28,5,Saturday
+R0488,2024-03-16 22:52:00,45-54,Male,North,Master'S,Student,Python,5,Twitter/X,Yes,Excellent content quality.,2024-03-16,2024-03,11,26,22,Saturday
+R0489,2024-12-27 21:20:00,35-44,Female,West,Bachelor'S,Employed,Power Bi,4,Instagram,Maybe,Excellent content quality.,2024-12-27,2024-12,52,26,21,Friday
+R0490,2024-01-27 05:26:00,55+,Female,North,High School,Unemployed,Python,4,Twitter/X,Maybe,Perfect for data science learners.,2024-01-27,2024-01,4,34,5,Saturday
+R0491,2024-06-16 01:11:00,45-54,Male,West,High School,Student,R,4,Linkedin,Yes,Needs more practice datasets.,2024-06-16,2024-06,24,29,1,Sunday
+R0492,2024-08-24 20:06:00,35-44,Female,West,High School,Employed,Python,4,Linkedin,Yes,Clean UI and fast results.,2024-08-24,2024-08,34,26,20,Saturday
+R0493,2024-06-21 16:25:00,25-34,Prefer Not To Say,South,Bachelor'S,Employed,Power Bi,4,Twitter/X,Yes,Looking forward to future updates.,2024-06-21,2024-06,25,34,16,Friday
+R0494,2024-07-08 13:01:00,25-34,Female,South,Master'S,Self-Employed,Tableau,2,Instagram,No,Very helpful for my career.,2024-07-08,2024-07,28,27,13,Monday
+R0495,2024-11-05 10:00:00,18-24,Female,West,Bachelor'S,Employed,Sql,4,Linkedin,Yes,Outstanding visualizations!,2024-11-05,2024-11,45,27,10,Tuesday
+R0496,2024-11-02 20:35:00,35-44,Non-Binary,East,High School,Student,Tableau,5,Instagram,Yes,Outstanding visualizations!,2024-11-02,2024-11,44,27,20,Saturday
+R0497,2024-10-08 20:10:00,25-34,Male,West,Master'S,Student,Python,5,Linkedin,Yes,Outstanding visualizations!,2024-10-08,2024-10,41,27,20,Tuesday
+R0498,2024-10-22 10:35:00,45-54,Female,North,Master'S,Employed,Python,1,Twitter/X,Yes,Perfect for data science learners.,2024-10-22,2024-10,43,34,10,Tuesday
+R0499,2024-04-22 06:39:00,55+,Prefer Not To Say,Central,Bachelor'S,Employed,Excel,5,Instagram,No,Helped me land my internship!,2024-04-22,2024-04,17,29,6,Monday
+R0500,2024-08-14 21:33:00,35-44,Male,West,Bachelor'S,Unemployed,R,4,Twitter/X,Yes,Good but could add more tutorials.,2024-08-14,2024-08,33,34,21,Wednesday
